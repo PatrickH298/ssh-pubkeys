@@ -1,2 +1,6 @@
 # ssh-pubkeys
-Current ssh pubkey store
+ssh pubkey store
+
+Connected:
+
+- Ansible
